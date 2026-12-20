@@ -122,7 +122,7 @@ Start the React development server:
 npm start
 ```
 
-The frontend normally runs at `http://localhost:3000`.
+The frontend normally runs at `http://localhost:3000`. 
 
 ## Available Scripts
 
