@@ -162,7 +162,6 @@ The frontend normally runs at `http://localhost:3000`.
 | `REACT_APP_SOCKET_URL` | No | Socket.IO server URL |
 
 ## Contributing
-
 1. Fork the repository.
 2. Create a feature branch.
 3. Make and test your changes.
