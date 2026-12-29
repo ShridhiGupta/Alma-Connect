@@ -97,7 +97,6 @@ Start the backend:
 ```bash
 npm run dev
 ```
-
 The API runs at `http://localhost:5000` by default.
 
 ### 3. Configure the frontend
