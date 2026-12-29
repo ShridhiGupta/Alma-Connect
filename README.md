@@ -77,7 +77,6 @@ cd Alma-Connect
 cd Backend
 npm install
 ```
-
 Create `Backend/.env` manually.
 
 ```dotenv
